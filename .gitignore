@@ -1,4 +1,7 @@
-data/
-*.json
-.env
 node_modules/
+data/
+*.db
+*.db-wal
+*.db-shm
+lulu-bank.json
+.env

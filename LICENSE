@@ -1,21 +1,43 @@
-MIT License
+رخصة حزمة شبكة لولو — Lulu Network Kit License
+النسخة 1.0 — 2026
 
-Copyright (c) 2026 codorix
+حقوق النشر © 2026 Codorix (codorix.com/u/100923268933260). كل الحقوق محفوظة إلا اللي مذكور هون.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+مسموح لك (مجاناً):
+1. تستعمل الحزمة ببوتك أو بوتاتك.
+2. تعدّل الحزمة لاستعمالك بالوضع المحلي (بلا مفتاح شبكة).
+3. تنشر النسخة الرسمية بدون تعديل، مع هالرخصة ورابط المستودع.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+ممنوع:
+1. نشر أو توزيع نسخة معدّلة باسم «شبكة لولو» أو «Lulu Network» أو بشكل بيوحي إنها رسمية.
+2. بيع الحزمة أو أي جزء منها، أو بيع العملة الافتراضية أو الحسابات أو الهويات مقابل فلوس حقيقية.
+3. شيل الحقوق أو الروابط اللي بالحزمة.
+4. محاولة التلاعب بسيرفر الشبكة الموحّدة أو تخطّي حمايته.
+5. ربط نسخة معدّلة بالشبكة الموحّدة. أي تعديل على النسخة الرسمية بيمرّ من المطوّر.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+العملة والهويات بالحزمة افتراضية للعب جوّا البوتات، بلا أي قيمة حقيقية، والهوية ليست وثيقة رسمية.
+
+الحزمة مقدّمة «كما هي» بلا أي ضمان. المطوّر مش مسؤول عن أي ضرر من استعمالها.
+المطوّر بيحتفظ بحق قبول أو رفض أو إيقاف أي بوت بالشبكة الموحّدة بأي وقت.
+
+────────────────────────────────────────
+
+Lulu Network Kit License — Version 1.0 — 2026
+Copyright © 2026 Codorix (codorix.com/u/100923268933260). All rights reserved except as stated below.
+
+You MAY (free of charge):
+1. Use the kit in your bot(s).
+2. Modify the kit for your own use in local mode (without a network key).
+3. Redistribute the unmodified official release together with this license and a link to the repository.
+
+You may NOT:
+1. Publish or distribute modified versions under the name "Lulu Network" / «شبكة لولو» or in any way that suggests they are official.
+2. Sell the kit or any part of it, or sell the virtual currency, accounts or IDs for real money.
+3. Remove credits or links contained in the kit.
+4. Attempt to tamper with or bypass the protections of the unified network server.
+5. Connect a modified build to the unified network. Any change to the official release goes through the developer.
+
+The currency and IDs are virtual, for in-bot play only, with no real value; the ID card is not an official document.
+
+THE KIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The developer is not liable for any damage arising from its use.
+The developer may accept, reject or suspend any bot on the unified network at any time.

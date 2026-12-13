@@ -1,0 +1,12 @@
+{
+  "bank_name": "بنك البوت",
+  "region_code": "LK",
+  "region_name": "إقليم البوت",
+  "region_motto": "",
+  "color1": "#1F2A44",
+  "color2": "#F2C14E",
+  "daily_prize_budget": 20000,
+  "platform": "messenger",
+  "timezone_offset_hours": 3,
+  "network_api": "https://codorix.net/lulu-bank"
+}
